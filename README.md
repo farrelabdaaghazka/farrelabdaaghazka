@@ -10,9 +10,9 @@ I design reproducible data pipelines, spatial models, and audit-verifiable schem
 - **Data Architecture:** Partitioned relational/NoSQL schemas, dbt transformations, and automated schema validation.
 
 **Selected Projects**
-- **Maritime Emission Calibration (`eu-mrv-maritime-lp`)** — Empirical ISO 14083 emission factor calibration and HiGHS Linear Programming fleet optimization across 2021–2025 EU-MRV records.
-- **Jabodetabek Transit Desert Engine** — PostGIS, GTFS, and OSMnx network routing pipeline quantifying first-mile walking access vs. Euclidean buffers.
-- **GeoAI Open-Burning Risk (`geoai-openburning-tangsel`)** — Spatial causal inference and remote sensing model estimating bare-land vulnerability and open-waste burning emissions.
+- **Maritime Emission Calibration (`eu-mrv-maritime-lp`)**  Empirical ISO 14083 emission factor calibration and HiGHS Linear Programming fleet optimization across 2021-2025 EU-MRV records.
+- **Jabodetabek Transit Desert Engine**  PostGIS, GTFS, and OSMnx network routing pipeline quantifying first-mile walking access vs. Euclidean buffers.
+- **GeoAI Open-Burning Risk (`geoai-openburning-tangsel`)**  Spatial causal inference and remote sensing model estimating bare-land vulnerability and open-waste burning emissions.
 - **TAKAR** — Automated household waste and carbon monitoring system backed by PostgreSQL/Supabase and event-driven workflows.
 
 **Tech Stack**
